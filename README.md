@@ -1,3 +1,10 @@
+> **Note:** FrogDB is undergoing a major overhaul to build a solid concurrency model, address
+> architectural shortcomings and "de-slop" the codebase. Models have improved dramatically since
+> the project has started and I'm taking the opportunity to rebuild on a more-solid foundation based
+> on learnings made during the first 9 months of the project. Commits may not be coming in as
+> frequently during this time as there is major rework going on in the background that requires much
+> slower iteration.
+
 <p align="center">
   <img src="assets/frogdb-logo-transparent.png" alt="FrogDB" width="210" />
 </p>
@@ -12,9 +19,6 @@ FrogDB is a memory-first database built in Rust with Tokio as the async engine (
 It is fully Redis wire protocol (RESP2 and RESP3) compatible so you can use it with any existing
 Redis client. FrogDB aims to be faster, safer, and easier to operate than existing solutions while
 supporting the full Redis 8 feature set, potentially adding additional features in the future.
-
-> **Note:** FrogDB's consistency model is currently being reworked and hardened, and the cluster
-> and replication code is being rewritten. Expect behavior and APIs in those areas to change.
 
 ## Goals
 
