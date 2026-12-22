@@ -1,9 +1,7 @@
-> **Note:** FrogDB is undergoing a major overhaul to build a solid concurrency model, address
-> architectural shortcomings and "de-slop" the codebase. Models have improved dramatically since
-> the project has started and I'm taking the opportunity to rebuild on a more-solid foundation based
-> on learnings made during the first 9 months of the project. Commits may not be coming in as
-> frequently during this time as there is major rework going on in the background that requires much
-> slower iteration.
+> **Status:** FrogDB is pre-release and under active development. Current work is a redesign of the
+> concurrency model and core architecture, building on what the first nine months of the project
+> taught me. The goal is a foundation that stays correct and fast as features are added, so commits
+> to `main` may land less often while it's in progress.
 
 <p align="center">
   <img src="assets/frogdb-logo-transparent.png" alt="FrogDB" width="210" />
